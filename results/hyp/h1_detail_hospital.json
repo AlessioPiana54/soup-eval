@@ -1,0 +1,12 @@
+{
+ "dataset": "hospital",
+ "eventi": 14642,
+ "archi_prom": 19,
+ "archi_pm4py": 19,
+ "solo_prom": [],
+ "solo_pm4py": [],
+ "n_event_couples_diversi": 0,
+ "somma_event_couples_prom": 23917,
+ "somma_event_couples_pm4py": 23917,
+ "diff_massime": []
+}

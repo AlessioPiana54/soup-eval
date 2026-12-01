@@ -1,0 +1,42 @@
+{
+ "gc16": {
+  "o2c_550k": {
+   "file": "bench_20261130-140630-prom-o2c_550k.jsonl",
+   "ok": true,
+   "rss": 13356.4,
+   "gc_log": "h6_gc_550k_16g.log"
+  },
+  "o2c_600k": {
+   "file": "bench_20261130-142334-prom-o2c_600k.jsonl",
+   "ok": false,
+   "rss": 13345.0,
+   "gc_log": "h6_gc_600k_16g.log"
+  }
+ },
+ "prom24": {
+  "punti": {
+   "o2c_750k": {
+    "file": "bench_20261130-145547-prom-o2c_750k.jsonl",
+    "ok": false,
+    "rss": 16090.1,
+    "errore": "RAM oltre il limite di 15856 MiB (RSS 16090 MiB), processo fermato dal driver; coda output: eval/tools/prom/lib/jgraph-5"
+   },
+   "o2c_600k": {
+    "file": "bench_20261130-145749-prom-o2c_600k.jsonl",
+    "ok": false,
+    "rss": 15884.4,
+    "errore": "RAM oltre il limite di 15856 MiB (RSS 15884 MiB), processo fermato dal driver; coda output: eval/tools/prom/lib/jgraph-5"
+   },
+   "o2c_550k": {
+    "file": "bench_20261130-145905-prom-o2c_550k.jsonl",
+    "ok": true,
+    "rss": 13811.4,
+    "errore": ""
+   }
+  },
+  "limite": {
+   "ultimo_ok_ordini": 550000,
+   "primo_fallito_ordini": 600000
+  }
+ }
+}

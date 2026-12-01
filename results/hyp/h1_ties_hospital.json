@@ -1,0 +1,37 @@
+{
+ "dataset": "hospital",
+ "oggetti_con_eventi_simultanei": 16,
+ "oggetti": 3688,
+ "regole": {
+  "timestamp, poi ordine nel file": {
+   "archi": 19,
+   "archi_diversi_da_prom": 0,
+   "identico_a_prom": true,
+   "archi_diversi_da_pm4py": 0,
+   "identico_a_pm4py": true
+  },
+  "timestamp, poi id evento (stringa)": {
+   "archi": 19,
+   "archi_diversi_da_prom": 0,
+   "identico_a_prom": true,
+   "archi_diversi_da_pm4py": 0,
+   "identico_a_pm4py": true
+  },
+  "timestamp, poi ordine inverso del file": {
+   "archi": 19,
+   "archi_diversi_da_prom": 0,
+   "identico_a_prom": true,
+   "archi_diversi_da_pm4py": 0,
+   "identico_a_pm4py": true
+  },
+  "timestamp, poi nome attivita'": {
+   "archi": 19,
+   "archi_diversi_da_prom": 0,
+   "identico_a_prom": true,
+   "archi_diversi_da_pm4py": 0,
+   "identico_a_pm4py": true
+  }
+ },
+ "archi_prom": 19,
+ "archi_pm4py": 19
+}

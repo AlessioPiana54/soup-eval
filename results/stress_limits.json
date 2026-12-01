@@ -1,0 +1,81 @@
+{
+ "known": {
+  "prom:250000": [
+   true,
+   7097.8,
+   "bench_20261130-031651-prom-o2c_250k.jsonl"
+  ],
+  "prom:300000": [
+   true,
+   7790.5,
+   "bench_20261130-032016-prom-o2c_300k.jsonl"
+  ],
+  "prom:350000": [
+   true,
+   9545.9,
+   "bench_20261130-032400-prom-o2c_350k.jsonl"
+  ],
+  "prom:500000": [
+   true,
+   13727.5,
+   "bench_20261130-033111-prom-o2c_500k.jsonl"
+  ],
+  "pm4py:250000": [
+   true,
+   9417.2,
+   "bench_20261130-034311-pm4py-o2c_250k.jsonl"
+  ],
+  "pm4py:300000": [
+   true,
+   11184.0,
+   "bench_20261130-035451-pm4py-o2c_300k.jsonl"
+  ],
+  "pm4py:350000": [
+   true,
+   13066.8,
+   "bench_20261130-040923-pm4py-o2c_350k.jsonl"
+  ],
+  "pm4py:500000": [
+   false,
+   15890.9,
+   "bench_20261130-042618-pm4py-o2c_500k.jsonl"
+  ],
+  "pm4py:400000": [
+   true,
+   14947.7,
+   "bench_20261130-042916-pm4py-o2c_400k.jsonl"
+  ],
+  "pm4py:450000": [
+   false,
+   16059.8,
+   "bench_20261130-045000-pm4py-o2c_450k.jsonl"
+  ],
+  "prom:750000": [
+   false,
+   12578.9,
+   "bench_20261130-045420-prom-o2c_750k.jsonl"
+  ],
+  "prom:600000": [
+   false,
+   13172.0,
+   "bench_20261130-060306-prom-o2c_600k.jsonl"
+  ],
+  "prom:550000": [
+   true,
+   13705.2,
+   "bench_20261130-064108-prom-o2c_550k.jsonl"
+  ]
+ },
+ "limits": {
+  "pm4py": {
+   "ultimo_ok_ordini": 400000,
+   "primo_fallito_ordini": 450000,
+   "gap_ordini": 50000
+  },
+  "prom": {
+   "ultimo_ok_ordini": 550000,
+   "primo_fallito_ordini": 600000,
+   "gap_ordini": 50000
+  }
+ }
+}

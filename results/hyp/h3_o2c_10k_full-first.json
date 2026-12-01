@@ -1,0 +1,101 @@
+{
+ "dataset": "datasets/synthetic/o2c_10k.json",
+ "order": "full-first",
+ "read_s": 3.48,
+ "events": 78052,
+ "relations": 205503,
+ "full_columns": {
+  "events": [
+   "ocel:eid",
+   "ocel:timestamp",
+   "ocel:activity"
+  ],
+  "objects": [
+   "ocel:oid",
+   "ocel:type"
+  ],
+  "relations": [
+   "ocel:eid",
+   "ocel:activity",
+   "ocel:timestamp",
+   "ocel:oid",
+   "ocel:type",
+   "ocel:qualifier"
+  ]
+ },
+ "has_o2o": true,
+ "calls": [
+  {
+   "variant": "full",
+   "fn": "ocdfg",
+   "call": 1,
+   "s": 11.491
+  },
+  {
+   "variant": "full",
+   "fn": "ocdfg",
+   "call": 2,
+   "s": 11.788
+  },
+  {
+   "variant": "full",
+   "fn": "ocdfg",
+   "call": 3,
+   "s": 11.453
+  },
+  {
+   "variant": "full",
+   "fn": "ocpn",
+   "call": 1,
+   "s": 5.939
+  },
+  {
+   "variant": "full",
+   "fn": "ocpn",
+   "call": 2,
+   "s": 5.739
+  },
+  {
+   "variant": "full",
+   "fn": "ocpn",
+   "call": 3,
+   "s": 5.777
+  },
+  {
+   "variant": "minimal",
+   "fn": "ocdfg",
+   "call": 1,
+   "s": 11.692
+  },
+  {
+   "variant": "minimal",
+   "fn": "ocdfg",
+   "call": 2,
+   "s": 11.961
+  },
+  {
+   "variant": "minimal",
+   "fn": "ocdfg",
+   "call": 3,
+   "s": 11.843
+  },
+  {
+   "variant": "minimal",
+   "fn": "ocpn",
+   "call": 1,
+   "s": 5.427
+  },
+  {
+   "variant": "minimal",
+   "fn": "ocpn",
+   "call": 2,
+   "s": 5.697
+  },
+  {
+   "variant": "minimal",
+   "fn": "ocpn",
+   "call": 3,
+   "s": 5.764
+  }
+ ]
+}

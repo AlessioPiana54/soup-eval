@@ -1,0 +1,28 @@
+{
+  "csv": "datasets/synthetic/o2c_sv_1k.csv",
+  "container": "eval-v2-database",
+  "truth": {
+    "events": 5895,
+    "entities": {
+      "customer": 50,
+      "invoice": 1000,
+      "item": 1000,
+      "order": 1000,
+      "package": 1000
+    },
+    "corr": 13790
+  },
+  "db": {
+    "events": 5895,
+    "entities": {
+      "customer": 50,
+      "invoice": 1000,
+      "item": 1000,
+      "order": 1000,
+      "package": 1000
+    },
+    "corr": 13790
+  },
+  "equivalent": true,
+  "differences": []
+}

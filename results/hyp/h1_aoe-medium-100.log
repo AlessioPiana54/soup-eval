@@ -1,0 +1,3 @@
+aoe-medium-100: archi ProM 23094 PM4Py 24471 | solo ProM 3607 solo PM4Py 4984 | in comune 19487 con event_couples diversi 7509, unique_objects diversi 17216, total_objects diversi 17364 | attivita' uguali True | start uguali False end uguali False
+aoe-medium-100 {'dataset': 'aoe-medium-100', 'eventi': 188833, 'archi_prom': 23094, 'archi_pm4py': 24471, 'n_event_couples_diversi': 7509, 'somma_event_couples_prom': 707191, 'somma_event_couples_pm4py': 707183}
+H1-AOE-DONE

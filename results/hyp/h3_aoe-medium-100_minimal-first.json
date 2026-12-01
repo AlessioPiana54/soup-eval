@@ -1,0 +1,65 @@
+{
+ "dataset": "datasets/raw/zenodo/age-of-empires/aoe_medium_100_matches.json",
+ "order": "minimal-first",
+ "read_s": 10.968,
+ "events": 188833,
+ "relations": 807100,
+ "full_columns": {
+  "events": [
+   "ocel:eid",
+   "ocel:timestamp",
+   "ocel:activity"
+  ],
+  "objects": [
+   "ocel:oid",
+   "ocel:type"
+  ],
+  "relations": [
+   "ocel:eid",
+   "ocel:activity",
+   "ocel:timestamp",
+   "ocel:oid",
+   "ocel:type",
+   "ocel:qualifier"
+  ]
+ },
+ "has_o2o": true,
+ "calls": [
+  {
+   "variant": "minimal",
+   "fn": "ocpn",
+   "call": 1,
+   "s": 31.502
+  },
+  {
+   "variant": "minimal",
+   "fn": "ocpn",
+   "call": 2,
+   "s": 32.283
+  },
+  {
+   "variant": "minimal",
+   "fn": "ocpn",
+   "call": 3,
+   "s": 32.324
+  },
+  {
+   "variant": "full",
+   "fn": "ocpn",
+   "call": 1,
+   "s": 32.199
+  },
+  {
+   "variant": "full",
+   "fn": "ocpn",
+   "call": 2,
+   "s": 32.333
+  },
+  {
+   "variant": "full",
+   "fn": "ocpn",
+   "call": 3,
+   "s": 32.317
+  }
+ ]
+}

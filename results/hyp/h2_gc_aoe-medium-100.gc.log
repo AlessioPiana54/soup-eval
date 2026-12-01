@@ -1,0 +1,36 @@
+OpenJDK 64-Bit Server VM (25.432-b06) for windows-amd64 JRE (1.8.0_432-b06), built on Oct 17 2024 09:44:22 by "jenkins" with unknown MS VC++:1937
+Memory: 4k page, physical 33282784k(22782948k free), swap 35379936k(20123128k free)
+CommandLine flags: -XX:InitialHeapSize=532524544 -XX:MaxHeapSize=17179869184 -XX:+PrintGC -XX:+PrintGCDetails -XX:+PrintGCTimeStamps -XX:+UseCompressedClassPointers -XX:+UseCompressedOops -XX:-UseLargePagesIndividualAllocation -XX:+UseParallelGC 
+0.654: [GC (Allocation Failure) [PSYoungGen: 130048K->3659K(151552K)] 130048K->3659K(498688K), 0.0055297 secs] [Times: user=0.00 sys=0.02, real=0.01 secs] 
+1.997: [GC (Allocation Failure) [PSYoungGen: 133707K->5450K(151552K)] 133707K->5522K(498688K), 0.0036633 secs] [Times: user=0.03 sys=0.00, real=0.00 secs] 
+2.527: [GC (Allocation Failure) [PSYoungGen: 135498K->5851K(151552K)] 135570K->5931K(498688K), 0.0042713 secs] [Times: user=0.01 sys=0.00, real=0.00 secs] 
+3.071: [GC (Allocation Failure) [PSYoungGen: 135899K->9954K(151552K)] 135979K->10042K(498688K), 0.0057197 secs] [Times: user=0.00 sys=0.00, real=0.01 secs] 
+5.685: [GC (Metadata GC Threshold) [PSYoungGen: 92090K->15010K(142336K)] 92178K->15106K(489472K), 0.0161395 secs] [Times: user=0.00 sys=0.00, real=0.02 secs] 
+5.701: [Full GC (Metadata GC Threshold) [PSYoungGen: 15010K->0K(142336K)] [ParOldGen: 96K->14647K(222208K)] 15106K->14647K(364544K), [Metaspace: 20794K->20794K(1067008K)], 0.0585431 secs] [Times: user=0.12 sys=0.12, real=0.06 secs] 
+6.501: [GC (Allocation Failure) [PSYoungGen: 126976K->2147K(142848K)] 141623K->16794K(365056K), 0.0018392 secs] [Times: user=0.00 sys=0.00, real=0.00 secs] 
+7.218: [GC (Allocation Failure) [PSYoungGen: 131683K->5683K(145408K)] 146330K->20338K(367616K), 0.0022629 secs] [Times: user=0.00 sys=0.00, real=0.00 secs] 
+7.573: [GC (Allocation Failure) [PSYoungGen: 135219K->14837K(164352K)] 149874K->78446K(386560K), 0.0633283 secs] [Times: user=0.06 sys=0.08, real=0.06 secs] 
+7.773: [GC (Allocation Failure) [PSYoungGen: 164341K->38892K(188416K)] 227950K->227293K(410624K), 0.0538150 secs] [Times: user=0.36 sys=0.16, real=0.05 secs] 
+7.827: [Full GC (Ergonomics) [PSYoungGen: 38892K->0K(188416K)] [ParOldGen: 188400K->221020K(559104K)] 227293K->221020K(747520K), [Metaspace: 31009K->31009K(1077248K)], 0.1760412 secs] [Times: user=1.62 sys=0.16, real=0.18 secs] 
+8.151: [GC (Allocation Failure) [PSYoungGen: 149504K->96753K(291840K)] 370524K->368466K(850944K), 0.0421254 secs] [Times: user=0.55 sys=0.03, real=0.04 secs] 
+8.332: [GC (Allocation Failure) [PSYoungGen: 291825K->133609K(328704K)] 563538K->555286K(887808K), 0.0781023 secs] [Times: user=0.88 sys=0.36, real=0.08 secs] 
+8.670: [GC (Allocation Failure) [PSYoungGen: 328681K->180329K(475136K)] 750358K->602014K(1034240K), 0.0447843 secs] [Times: user=0.39 sys=0.20, real=0.04 secs] 
+9.026: [GC (Allocation Failure) [PSYoungGen: 441449K->241146K(502272K)] 863134K->708038K(1061376K), 0.0575358 secs] [Times: user=0.53 sys=0.36, real=0.06 secs] 
+9.084: [Full GC (Ergonomics) [PSYoungGen: 241146K->0K(502272K)] [ParOldGen: 466892K->307196K(747008K)] 708038K->307196K(1249280K), [Metaspace: 31705K->31705K(1077248K)], 0.2319792 secs] [Times: user=2.47 sys=0.33, real=0.23 secs] 
+10.215: [GC (Allocation Failure) [PSYoungGen: 261120K->95190K(586240K)] 568316K->402386K(1333248K), 0.0293869 secs] [Times: user=0.44 sys=0.00, real=0.03 secs] 
+317.983: [GC (Allocation Failure) [PSYoungGen: 448982K->53883K(636416K)] 756178K->450629K(1383424K), 0.0350521 secs] [Times: user=0.47 sys=0.02, real=0.03 secs] 
+318.258: [GC (Allocation Failure) [PSYoungGen: 407675K->224K(732672K)] 804421K->450695K(1479680K), 0.0253688 secs] [Times: user=0.17 sys=0.00, real=0.03 secs] 
+318.694: [GC (Allocation Failure) [PSYoungGen: 464608K->64K(734208K)] 915079K->450543K(1481216K), 0.0026342 secs] [Times: user=0.00 sys=0.00, real=0.00 secs] 
+318.992: [GC (Allocation Failure) [PSYoungGen: 464448K->64K(779264K)] 914927K->450543K(1526272K), 0.0021104 secs] [Times: user=0.00 sys=0.00, real=0.00 secs] 
+319.347: [GC (Allocation Failure) [PSYoungGen: 537152K->96K(796672K)] 987631K->450575K(1543680K), 0.0021064 secs] [Times: user=0.00 sys=0.00, real=0.00 secs] 
+319.715: [GC (Allocation Failure) [PSYoungGen: 537184K->128K(820736K)] 987663K->450607K(1567744K), 0.0021251 secs] [Times: user=0.00 sys=0.00, real=0.00 secs] 
+320.130: [GC (Allocation Failure) [PSYoungGen: 597632K->256K(840704K)] 1048111K->450735K(1587712K), 0.0018945 secs] [Times: user=0.00 sys=0.00, real=0.00 secs] 
+Heap
+ PSYoungGen      total 840704K, used 508360K [0x000000066ab00000, 0x00000006af200000, 0x00000007c0000000)
+  eden space 597504K, 85% used [0x000000066ab00000,0x0000000689b32198,0x000000068f280000)
+  from space 243200K, 0% used [0x000000068f280000,0x000000068f2c0000,0x000000069e000000)
+  to   space 233984K, 0% used [0x00000006a0d80000,0x00000006a0d80000,0x00000006af200000)
+ ParOldGen       total 747008K, used 450479K [0x00000003c0000000, 0x00000003ed980000, 0x000000066ab00000)
+  object space 747008K, 60% used [0x00000003c0000000,0x00000003db7ebde8,0x00000003ed980000)
+ Metaspace       used 31811K, capacity 32194K, committed 32640K, reserved 1077248K
+  class space    used 4079K, capacity 4215K, committed 4224K, reserved 1048576K

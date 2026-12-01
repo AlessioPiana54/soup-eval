@@ -1,0 +1,65 @@
+{
+ "dataset": "datasets/synthetic/o2c_100k.json",
+ "order": "minimal-first",
+ "read_s": 36.48,
+ "events": 781276,
+ "relations": 2059511,
+ "full_columns": {
+  "events": [
+   "ocel:eid",
+   "ocel:timestamp",
+   "ocel:activity"
+  ],
+  "objects": [
+   "ocel:oid",
+   "ocel:type"
+  ],
+  "relations": [
+   "ocel:eid",
+   "ocel:activity",
+   "ocel:timestamp",
+   "ocel:oid",
+   "ocel:type",
+   "ocel:qualifier"
+  ]
+ },
+ "has_o2o": true,
+ "calls": [
+  {
+   "variant": "minimal",
+   "fn": "ocpn",
+   "call": 1,
+   "s": 73.809
+  },
+  {
+   "variant": "minimal",
+   "fn": "ocpn",
+   "call": 2,
+   "s": 78.942
+  },
+  {
+   "variant": "minimal",
+   "fn": "ocpn",
+   "call": 3,
+   "s": 78.805
+  },
+  {
+   "variant": "full",
+   "fn": "ocpn",
+   "call": 1,
+   "s": 79.529
+  },
+  {
+   "variant": "full",
+   "fn": "ocpn",
+   "call": 2,
+   "s": 79.396
+  },
+  {
+   "variant": "full",
+   "fn": "ocpn",
+   "call": 3,
+   "s": 79.778
+  }
+ ]
+}

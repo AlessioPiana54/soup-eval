@@ -1,0 +1,2 @@
+log = import_ocel_2_0_from_json("<soup-eval>/datasets/raw/zenodo/age-of-empires/aoe_small_1_match.json");
+model = oc_pm_discovery(log);

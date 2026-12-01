@@ -1,0 +1,13 @@
+# Override per eseguire SOUP v1.0 in isolamento dal resto (non tocca soup-tool_* né i container esistenti).
+# Uso: scripts/stack.sh v1 up   (progetto Compose: soup-eval-v1). Porte invariate: 4200, 8080, 7687, 3000 -> una sola versione per volta.
+services:
+  angular:
+    container_name: eval-v1-app
+  flask:
+    container_name: eval-v1-engine
+    # API su 18080: 4200/8080 sono occupate da altri container in esecuzione
+    ports: !override
+      - "127.0.0.1:18080:8080"
+  memgraph:
+    # NOME OBBLIGATORIO: il backend v1.0 cerca il container con docker.containers.get('soup-database')
+    container_name: soup-database

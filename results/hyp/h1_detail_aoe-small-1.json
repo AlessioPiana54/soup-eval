@@ -1,0 +1,695 @@
+{
+ "dataset": "aoe-small-1",
+ "eventi": 823,
+ "archi_prom": 976,
+ "archi_pm4py": 984,
+ "solo_prom": [
+  [
+   "Command Queue Archer",
+   "Complete Queue Skirmisher",
+   "Archery Range"
+  ],
+  [
+   "Command Queue Archer",
+   "Start Build Barracks",
+   "Match"
+  ],
+  [
+   "Command Queue Eagle Scout",
+   "Complete Queue Knight",
+   "Match"
+  ],
+  [
+   "Command Queue Eagle Scout",
+   "Complete Research Squires",
+   "Match"
+  ],
+  [
+   "Command Queue Eagle Scout",
+   "Complete Research Squires",
+   "Session"
+  ],
+  [
+   "Command Queue Eagle Scout",
+   "Start Build Farm",
+   "Match"
+  ],
+  [
+   "Command Queue Knight",
+   "Complete Queue Eagle Scout",
+   "Match"
+  ],
+  [
+   "Command Queue Scout Cavalry",
+   "Complete Queue Skirmisher",
+   "Match"
+  ],
+  [
+   "Command Queue Skirmisher",
+   "Command Queue Villager",
+   "Match"
+  ],
+  [
+   "Command Queue Skirmisher",
+   "Complete Build Blacksmith",
+   "Match"
+  ],
+  [
+   "Command Queue Skirmisher",
+   "Complete Build Blacksmith",
+   "Session"
+  ],
+  [
+   "Command Queue Villager",
+   "Command Queue Spearman",
+   "Match"
+  ],
+  [
+   "Command Queue Villager",
+   "Create Initial Town Center",
+   "Player"
+  ],
+  [
+   "Command Queue Villager",
+   "Create Initial Town Center",
+   "Session"
+  ],
+  [
+   "Command Queue Villager",
+   "Create Initial Villager",
+   "Match"
+  ],
+  [
+   "Command Queue Villager",
+   "Start Queue Villager",
+   "Match"
+  ],
+  [
+   "Command Queue Villager",
+   "Start Queue Villager",
+   "Session"
+  ],
+  [
+   "Command Research Bodkin Arrow",
+   "Start Research Bodkin Arrow",
+   "Match"
+  ],
+  [
+   "Command Research Castle Age",
+   "Command Queue Eagle Scout",
+   "Match"
+  ],
+  [
+   "Command Research Castle Age",
+   "Start Research Castle Age",
+   "Match"
+  ],
+  [
+   "Command Research Castle Age",
+   "Start Research Castle Age",
+   "Session"
+  ],
+  [
+   "Command Research Castle Age",
+   "Start Research Castle Age",
+   "Town Center"
+  ],
+  [
+   "Command Research Feudal Age",
+   "Command Research Loom",
+   "Match"
+  ],
+  [
+   "Command Research Loom",
+   "Complete Queue Villager",
+   "Session"
+  ],
+  [
+   "Command Research Loom",
+   "Complete Queue Villager",
+   "Town Center"
+  ],
+  [
+   "Command Research Padded Archer Armor",
+   "Start Research Padded Archer Armor",
+   "Blacksmith"
+  ],
+  [
+   "Command Research Padded Archer Armor",
+   "Start Research Padded Archer Armor",
+   "Match"
+  ],
+  [
+   "Command Research Padded Archer Armor",
+   "Start Research Padded Archer Armor",
+   "Session"
+  ],
+  [
+   "Command Research Squires",
+   "Command Research Crossbowman",
+   "Match"
+  ],
+  [
+   "Complete Build Archery Range",
+   "Command Queue Archer",
+   "Archery Range"
+  ],
+  [
+   "Complete Build Archery Range",
+   "Complete Queue Scout Cavalry",
+   "Match"
+  ],
+  [
+   "Complete Build Archery Range",
+   "Complete Queue Scout Cavalry",
+   "Session"
+  ],
+  [
+   "Complete Build Blacksmith",
+   "Complete Queue Skirmisher",
+   "Match"
+  ],
+  [
+   "Complete Build Farm",
+   "Command Queue Eagle Scout",
+   "Match"
+  ],
+  [
+   "Complete Build House",
+   "Command Queue Skirmisher",
+   "Match"
+  ],
+  [
+   "Complete Build House",
+   "Command Queue Skirmisher",
+   "Session"
+  ],
+  [
+   "Complete Build House",
+   "Complete Build Farm",
+   "Match"
+  ],
+  [
+   "Complete Build House",
+   "Complete Queue Knight",
+   "Session"
+  ],
+  [
+   "Complete Build House",
+   "Start Build Farm",
+   "Match"
+  ],
+  [
+   "Complete Build Mining Camp",
+   "Start Build Farm",
+   "Session"
+  ],
+  [
+   "Complete Build Stable",
+   "Command Queue Villager",
+   "Session"
+  ],
+  [
+   "Complete Build Stable",
+   "Complete Build House",
+   "Villager"
+  ],
+  [
+   "Complete Build Stable",
+   "Complete Queue Skirmisher",
+   "Match"
+  ],
+  [
+   "Complete Queue Archer",
+   "Complete Build House",
+   "Match"
+  ],
+  [
+   "Complete Queue Archer",
+   "Complete Queue Villager",
+   "Match"
+  ],
+  [
+   "Complete Queue Archer",
+   "Start Research Crossbowman",
+   "Archery Range"
+  ],
+  [
+   "Complete Queue Archer",
+   "Start Research Crossbowman",
+   "Match"
+  ],
+  [
+   "Complete Queue Archer",
+   "Start Research Crossbowman",
+   "Session"
+  ],
+  [
+   "Complete Queue Eagle Scout",
+   "Complete Queue Archer",
+   "Match"
+  ],
+  [
+   "Complete Queue Eagle Scout",
+   "Start Research Eagle Warrior",
+   "Barracks"
+  ]
+ ],
+ "solo_pm4py": [
+  [
+   "Command Queue Archer",
+   "Complete Research Crossbowman",
+   "Archery Range"
+  ],
+  [
+   "Command Queue Archer",
+   "Complete Research Crossbowman",
+   "Match"
+  ],
+  [
+   "Command Queue Archer",
+   "Complete Research Crossbowman",
+   "Session"
+  ],
+  [
+   "Command Queue Eagle Scout",
+   "Complete Queue Archer",
+   "Match"
+  ],
+  [
+   "Command Queue Eagle Scout",
+   "Complete Queue Eagle Scout",
+   "Match"
+  ],
+  [
+   "Command Queue Eagle Scout",
+   "Complete Queue Villager",
+   "Session"
+  ],
+  [
+   "Command Queue Eagle Scout",
+   "Complete Research Eagle Warrior",
+   "Barracks"
+  ],
+  [
+   "Command Queue Eagle Scout",
+   "Complete Research Scale Mail Armor",
+   "Match"
+  ],
+  [
+   "Command Queue Eagle Scout",
+   "Complete Research Scale Mail Armor",
+   "Session"
+  ],
+  [
+   "Command Queue Eagle Scout",
+   "Start Build Siege Workshop",
+   "Session"
+  ],
+  [
+   "Command Queue Knight",
+   "Start Build Farm",
+   "Match"
+  ],
+  [
+   "Command Queue Scout Cavalry",
+   "Start Queue Archer",
+   "Match"
+  ],
+  [
+   "Command Queue Skirmisher",
+   "Complete Build House",
+   "Match"
+  ],
+  [
+   "Command Queue Skirmisher",
+   "Complete Build House",
+   "Session"
+  ],
+  [
+   "Command Queue Skirmisher",
+   "Start Build House",
+   "Match"
+  ],
+  [
+   "Command Queue Villager",
+   "Command Queue Archer",
+   "Match"
+  ],
+  [
+   "Command Queue Villager",
+   "Command Queue Eagle Scout",
+   "Match"
+  ],
+  [
+   "Command Queue Villager",
+   "Complete Queue Villager",
+   "Villager"
+  ],
+  [
+   "Command Queue Villager",
+   "Complete Research Feudal Age",
+   "Match"
+  ],
+  [
+   "Command Queue Villager",
+   "Create Initial Eagle Scout",
+   "Match"
+  ],
+  [
+   "Command Queue Villager",
+   "Create Initial Eagle Scout",
+   "Player"
+  ],
+  [
+   "Command Queue Villager",
+   "Create Initial Eagle Scout",
+   "Session"
+  ],
+  [
+   "Command Queue Villager",
+   "Create Initial Pig",
+   "Match"
+  ],
+  [
+   "Command Queue Villager",
+   "Create Initial Pig",
+   "Player"
+  ],
+  [
+   "Command Queue Villager",
+   "Create Initial Pig",
+   "Session"
+  ],
+  [
+   "Command Queue Villager",
+   "Start Queue Archer",
+   "Session"
+  ],
+  [
+   "Command Queue Villager",
+   "Start Queue Eagle Scout",
+   "Session"
+  ],
+  [
+   "Command Queue Villager",
+   "Start Research Loom",
+   "Town Center"
+  ],
+  [
+   "Command Research Bodkin Arrow",
+   "Command Research Squires",
+   "Match"
+  ],
+  [
+   "Command Research Castle Age",
+   "Command Queue Archer",
+   "Session"
+  ],
+  [
+   "Command Research Castle Age",
+   "Complete Queue Villager",
+   "Match"
+  ],
+  [
+   "Command Research Castle Age",
+   "Complete Research Castle Age",
+   "Town Center"
+  ],
+  [
+   "Command Research Castle Age",
+   "Start Build Barracks",
+   "Match"
+  ],
+  [
+   "Command Research Feudal Age",
+   "Start Research Feudal Age",
+   "Session"
+  ],
+  [
+   "Command Research Feudal Age",
+   "Start Research Feudal Age",
+   "Town Center"
+  ],
+  [
+   "Command Research Loom",
+   "Start Research Loom",
+   "Session"
+  ],
+  [
+   "Command Research Loom",
+   "Start Research Loom",
+   "Town Center"
+  ],
+  [
+   "Command Research Padded Archer Armor",
+   "Complete Research Padded Archer Armor",
+   "Blacksmith"
+  ],
+  [
+   "Command Research Padded Archer Armor",
+   "Complete Research Padded Archer Armor",
+   "Match"
+  ],
+  [
+   "Command Research Padded Archer Armor",
+   "Complete Research Padded Archer Armor",
+   "Session"
+  ],
+  [
+   "Command Research Squires",
+   "Start Research Bodkin Arrow",
+   "Match"
+  ],
+  [
+   "Complete Build Archery Range",
+   "Start Build Farm",
+   "Match"
+  ],
+  [
+   "Complete Build Archery Range",
+   "Start Build Farm",
+   "Session"
+  ],
+  [
+   "Complete Build Archery Range",
+   "Start Queue Archer",
+   "Archery Range"
+  ],
+  [
+   "Complete Build Barracks",
+   "Start Queue Eagle Scout",
+   "Barracks"
+  ],
+  [
+   "Complete Build Blacksmith",
+   "Command Queue Archer",
+   "Match"
+  ],
+  [
+   "Complete Build Farm",
+   "Start Build Blacksmith",
+   "Session"
+  ],
+  [
+   "Complete Build House",
+   "Complete Build Blacksmith",
+   "Match"
+  ],
+  [
+   "Complete Build House",
+   "Complete Build Blacksmith",
+   "Session"
+  ],
+  [
+   "Complete Build House",
+   "Start Queue Villager",
+   "Match"
+  ]
+ ],
+ "n_event_couples_diversi": 150,
+ "somma_event_couples_prom": 3060,
+ "somma_event_couples_pm4py": 3059,
+ "diff_massime": [
+  {
+   "arco": [
+    "Complete Queue Eagle Scout",
+    "Complete Queue Eagle Scout",
+    "Session"
+   ],
+   "prom": 1,
+   "pm4py": 13
+  },
+  {
+   "arco": [
+    "Complete Queue Eagle Scout",
+    "Start Queue Eagle Scout",
+    "Session"
+   ],
+   "prom": 34,
+   "pm4py": 22
+  },
+  {
+   "arco": [
+    "Complete Queue Eagle Scout",
+    "Start Queue Eagle Scout",
+    "Match"
+   ],
+   "prom": 34,
+   "pm4py": 22
+  },
+  {
+   "arco": [
+    "Start Queue Eagle Scout",
+    "Complete Queue Eagle Scout",
+    "Session"
+   ],
+   "prom": 13,
+   "pm4py": 1
+  },
+  {
+   "arco": [
+    "Complete Queue Eagle Scout",
+    "Complete Queue Eagle Scout",
+    "Match"
+   ],
+   "prom": 1,
+   "pm4py": 13
+  },
+  {
+   "arco": [
+    "Command Queue Villager",
+    "Start Queue Villager",
+    "Villager"
+   ],
+   "prom": 82,
+   "pm4py": 75
+  },
+  {
+   "arco": [
+    "Start Queue Villager",
+    "Complete Queue Villager",
+    "Villager"
+   ],
+   "prom": 84,
+   "pm4py": 78
+  },
+  {
+   "arco": [
+    "Command Queue Villager",
+    "Start Queue Villager",
+    "Town Center"
+   ],
+   "prom": 7,
+   "pm4py": 1
+  },
+  {
+   "arco": [
+    "Start Queue Villager",
+    "Command Queue Villager",
+    "Match"
+   ],
+   "prom": 15,
+   "pm4py": 20
+  },
+  {
+   "arco": [
+    "Start Queue Villager",
+    "Command Queue Villager",
+    "Session"
+   ],
+   "prom": 24,
+   "pm4py": 29
+  },
+  {
+   "arco": [
+    "Start Queue Villager",
+    "Complete Queue Villager",
+    "Town Center"
+   ],
+   "prom": 31,
+   "pm4py": 27
+  },
+  {
+   "arco": [
+    "Command Queue Villager",
+    "Command Queue Villager",
+    "Town Center"
+   ],
+   "prom": 23,
+   "pm4py": 27
+  },
+  {
+   "arco": [
+    "Complete Queue Villager",
+    "Start Queue Villager",
+    "Town Center"
+   ],
+   "prom": 78,
+   "pm4py": 82
+  },
+  {
+   "arco": [
+    "Start Queue Villager",
+    "Complete Queue Villager",
+    "Match"
+   ],
+   "prom": 29,
+   "pm4py": 25
+  },
+  {
+   "arco": [
+    "Command Queue Archer",
+    "Command Queue Archer",
+    "Match"
+   ],
+   "prom": 14,
+   "pm4py": 17
+  },
+  {
+   "arco": [
+    "Start Queue Villager",
+    "Complete Queue Archer",
+    "Match"
+   ],
+   "prom": 4,
+   "pm4py": 1
+  },
+  {
+   "arco": [
+    "Command Queue Villager",
+    "Command Queue Villager",
+    "Match"
+   ],
+   "prom": 28,
+   "pm4py": 31
+  },
+  {
+   "arco": [
+    "Start Queue Villager",
+    "Command Queue Archer",
+    "Match"
+   ],
+   "prom": 6,
+   "pm4py": 3
+  },
+  {
+   "arco": [
+    "Start Queue Archer",
+    "Start Build Farm",
+    "Match"
+   ],
+   "prom": 4,
+   "pm4py": 2
+  },
+  {
+   "arco": [
+    "Complete Queue Archer",
+    "Start Queue Archer",
+    "Archery Range"
+   ],
+   "prom": 26,
+   "pm4py": 28
+  }
+ ]
+}

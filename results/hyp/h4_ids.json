@@ -1,0 +1,53 @@
+{
+ "nodi_per_prova": 200000,
+ "prove": [
+  {
+   "db": "memgraph",
+   "prova": "T1 UNWIND",
+   "inversioni": 0,
+   "nodi": 200000
+  },
+  {
+   "db": "memgraph",
+   "prova": "T2 LOAD CSV",
+   "inversioni": 0,
+   "nodi": 200000
+  },
+  {
+   "db": "memgraph",
+   "prova": "T3 ricrea dopo DETACH DELETE (stessa sessione del DB)",
+   "inversioni": 0,
+   "nodi": 200000
+  },
+  {
+   "db": "memgraph",
+   "prova": "T4 ricrea dopo cancellazione e riavvio del container",
+   "inversioni": 0,
+   "nodi": 200000
+  },
+  {
+   "db": "neo4j",
+   "prova": "T1 UNWIND",
+   "inversioni": 0,
+   "nodi": 200000
+  },
+  {
+   "db": "neo4j",
+   "prova": "T2 LOAD CSV",
+   "inversioni": 0,
+   "nodi": 200000
+  },
+  {
+   "db": "neo4j",
+   "prova": "T3 ricrea dopo DETACH DELETE (stessa sessione del DB)",
+   "inversioni": 0,
+   "nodi": 200000
+  },
+  {
+   "db": "neo4j",
+   "prova": "T4 ricrea dopo cancellazione e riavvio del container",
+   "inversioni": 0,
+   "nodi": 200000
+  }
+ ]
+}

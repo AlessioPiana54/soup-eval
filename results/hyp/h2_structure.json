@@ -1,0 +1,92 @@
+{
+ "aoe-small-1": {
+  "eventi": 823,
+  "oggetti": 181,
+  "tipi_evento_dichiarati": 87,
+  "tipi_evento_usati": 87,
+  "tipi_oggetto": 17,
+  "relazioni_evento_oggetto": 3291,
+  "relazioni_oggetto_oggetto": 937,
+  "relazioni_per_evento": 4.0
+ },
+ "aoe-medium-100": {
+  "eventi": 188833,
+  "oggetti": 40604,
+  "tipi_evento_dichiarati": 482,
+  "tipi_evento_usati": 482,
+  "tipi_oggetto": 27,
+  "relazioni_evento_oggetto": 807100,
+  "relazioni_oggetto_oggetto": 297786,
+  "relazioni_per_evento": 4.27
+ },
+ "p2p": {
+  "eventi": 8300,
+  "oggetti": 4493,
+  "tipi_evento_dichiarati": 12,
+  "tipi_evento_usati": 12,
+  "tipi_oggetto": 6,
+  "relazioni_evento_oggetto": 16827,
+  "relazioni_oggetto_oggetto": 0,
+  "relazioni_per_evento": 2.03
+ },
+ "hospital": {
+  "eventi": 14642,
+  "oggetti": 3688,
+  "tipi_evento_dichiarati": 9,
+  "tipi_evento_usati": 9,
+  "tipi_oggetto": 8,
+  "relazioni_evento_oggetto": 27605,
+  "relazioni_oggetto_oggetto": 0,
+  "relazioni_per_evento": 1.89
+ },
+ "hiring": {
+  "eventi": 18119,
+  "oggetti": 3768,
+  "tipi_evento_dichiarati": 24,
+  "tipi_evento_usati": 24,
+  "tipi_oggetto": 6,
+  "relazioni_evento_oggetto": 34908,
+  "relazioni_oggetto_oggetto": 0,
+  "relazioni_per_evento": 1.93
+ },
+ "order-management": {
+  "eventi": 21008,
+  "oggetti": 10840,
+  "tipi_evento_dichiarati": 11,
+  "tipi_evento_usati": 11,
+  "tipi_oggetto": 6,
+  "relazioni_evento_oggetto": 147463,
+  "relazioni_oggetto_oggetto": 28391,
+  "relazioni_per_evento": 7.02
+ },
+ "o2c": {
+  "eventi": 28278,
+  "oggetti": 8819,
+  "tipi_evento_dichiarati": 22,
+  "tipi_evento_usati": 22,
+  "tipi_oggetto": 9,
+  "relazioni_evento_oggetto": 55360,
+  "relazioni_oggetto_oggetto": 0,
+  "relazioni_per_evento": 1.96
+ },
+ "o2c_10k": {
+  "eventi": 78052,
+  "oggetti": 57832,
+  "tipi_evento_dichiarati": 6,
+  "tipi_evento_usati": 6,
+  "tipi_oggetto": 5,
+  "relazioni_evento_oggetto": 205503,
+  "relazioni_oggetto_oggetto": 25577,
+  "relazioni_per_evento": 2.63
+ },
+ "o2c_100k": {
+  "eventi": 781276,
+  "oggetti": 579254,
+  "tipi_evento_dichiarati": 6,
+  "tipi_evento_usati": 6,
+  "tipi_oggetto": 5,
+  "relazioni_evento_oggetto": 2059511,
+  "relazioni_oggetto_oggetto": 257071,
+  "relazioni_per_evento": 2.64
+ }
+}

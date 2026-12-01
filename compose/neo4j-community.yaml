@@ -1,0 +1,21 @@
+# Neo4j 5.26 Community per ocean-lib standalone (un solo database, nessun APOC/GDS richiesto da ocean-lib).
+# Uso: docker compose -p soup-eval-neo4j --env-file .env -f compose/neo4j-community.yaml up -d
+# Bolt su 127.0.0.1:7690 (non 7687, per non confliggere con Memgraph/v1.0); browser su 7475. Password in soup-eval/.env (non stamparla).
+services:
+  neo4j:
+    image: neo4j:5.26-community
+    container_name: eval-neo4j
+    environment:
+      - NEO4J_AUTH=neo4j/${NEO4J_EVAL_PASSWORD:?missing in .env}
+      - NEO4J_server_memory_heap_max__size=4G
+      - NEO4J_server_memory_pagecache_size=2G
+      - NEO4J_server_directories_import=/datasets
+    ports:
+      - "127.0.0.1:7690:7687"
+      - "127.0.0.1:7475:7474"
+    volumes:
+      - neo4j-eval-data:/data
+      # ocean-lib carica i CSV con LOAD CSV file:///<path>: i dataset sono montati come import dir di Neo4j (/datasets) (percorsi relativi nei config)
+      - ../ocean-run:/datasets:ro
+volumes:
+  neo4j-eval-data:

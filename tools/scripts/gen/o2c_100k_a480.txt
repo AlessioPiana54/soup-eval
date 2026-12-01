@@ -1,0 +1,2 @@
+log = import_ocel_2_0_from_json("<soup-eval>/datasets/synthetic/o2c_100k_a480.json");
+model = oc_pm_discovery(log);

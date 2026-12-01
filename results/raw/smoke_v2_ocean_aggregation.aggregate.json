@@ -1,0 +1,1 @@
+{"http_status_code":400,"message":"Invalid parameters - steps[0].ent_type: is required; steps[0].group_by: is required; steps[1].group_by: is required","response_data":{"steps[0].ent_type":"is required","steps[0].group_by":"is required","steps[1].group_by":"is required"}}

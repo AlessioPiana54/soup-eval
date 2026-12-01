@@ -1,0 +1,37 @@
+{
+ "dataset": "o2c",
+ "oggetti_con_eventi_simultanei": 0,
+ "oggetti": 8819,
+ "regole": {
+  "timestamp, poi ordine nel file": {
+   "archi": 42,
+   "archi_diversi_da_prom": 0,
+   "identico_a_prom": true,
+   "archi_diversi_da_pm4py": 0,
+   "identico_a_pm4py": true
+  },
+  "timestamp, poi id evento (stringa)": {
+   "archi": 42,
+   "archi_diversi_da_prom": 0,
+   "identico_a_prom": true,
+   "archi_diversi_da_pm4py": 0,
+   "identico_a_pm4py": true
+  },
+  "timestamp, poi ordine inverso del file": {
+   "archi": 42,
+   "archi_diversi_da_prom": 0,
+   "identico_a_prom": true,
+   "archi_diversi_da_pm4py": 0,
+   "identico_a_pm4py": true
+  },
+  "timestamp, poi nome attivita'": {
+   "archi": 42,
+   "archi_diversi_da_prom": 0,
+   "identico_a_prom": true,
+   "archi_diversi_da_pm4py": 0,
+   "identico_a_pm4py": true
+  }
+ },
+ "archi_prom": 42,
+ "archi_pm4py": 42
+}

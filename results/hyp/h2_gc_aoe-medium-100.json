@@ -1,0 +1,14 @@
+{
+ "dataset": "aoe-medium-100",
+ "xmx": "16G",
+ "wall_s": 321.5,
+ "plugin_s": {
+  "Import OCEL 2.0 from JSON": 2.634,
+  "OC-PM Discovery": 310.728
+ },
+ "gc_pause_total_s": 0.93,
+ "gc_events": 24,
+ "full_gc": 3,
+ "gc_share_of_discovery": 0.003,
+ "ok": true
+}

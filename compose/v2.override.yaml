@@ -1,0 +1,15 @@
+# Override per SOUP v2.0 (tag v2.0): nomi dedicati + tetti di memoria (Docker Desktop/WSL2 ha ~16 GB totali).
+# Uso: scripts/stack.sh v2 up   (progetto Compose: soup-eval-v2). Porte: 4200, 8080, 8081, 7689 (Bolt), 7444, 3300 (Lab).
+services:
+  angular:
+    container_name: eval-v2-app
+  flask:
+    container_name: eval-v2-engine
+    # API su 18080: 4200/8080 sono occupate da altri container in esecuzione
+    ports: !override
+      - "127.0.0.1:18080:8080"
+      - "127.0.0.1:18081:8081"
+  memgraph:
+    container_name: eval-v2-database
+  lab:
+    container_name: eval-v2-lab

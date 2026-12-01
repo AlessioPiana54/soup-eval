@@ -1,0 +1,30 @@
+{
+  "csv": "versions/soup-v2.0/soup-app/public/examples/order_process.csv",
+  "container": "eval-v2-database",
+  "truth": {
+    "events": 21,
+    "entities": {
+      "Invoice": 2,
+      "Item": 5,
+      "Order": 2,
+      "Payment": 1,
+      "SupplierOrder": 2,
+      "Tray": 4
+    },
+    "corr": 51
+  },
+  "db": {
+    "events": 21,
+    "entities": {
+      "Invoice": 2,
+      "Item": 5,
+      "Order": 2,
+      "Payment": 1,
+      "SupplierOrder": 2,
+      "Tray": 4
+    },
+    "corr": 51
+  },
+  "equivalent": true,
+  "differences": []
+}

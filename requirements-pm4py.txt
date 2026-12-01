@@ -1,0 +1,5 @@
+# Ambiente PM4Py per il confronto sulla discovery: stesse versioni pinnate da SOUP v2.0
+pm4py==2.7.17
+graphviz==0.21
+pandas==2.2.3
+numpy==2.2.6

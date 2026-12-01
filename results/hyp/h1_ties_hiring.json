@@ -1,0 +1,37 @@
+{
+ "dataset": "hiring",
+ "oggetti_con_eventi_simultanei": 13,
+ "oggetti": 3768,
+ "regole": {
+  "timestamp, poi ordine nel file": {
+   "archi": 46,
+   "archi_diversi_da_prom": 0,
+   "identico_a_prom": true,
+   "archi_diversi_da_pm4py": 0,
+   "identico_a_pm4py": true
+  },
+  "timestamp, poi id evento (stringa)": {
+   "archi": 46,
+   "archi_diversi_da_prom": 0,
+   "identico_a_prom": true,
+   "archi_diversi_da_pm4py": 0,
+   "identico_a_pm4py": true
+  },
+  "timestamp, poi ordine inverso del file": {
+   "archi": 49,
+   "archi_diversi_da_prom": 6,
+   "identico_a_prom": false,
+   "archi_diversi_da_pm4py": 6,
+   "identico_a_pm4py": false
+  },
+  "timestamp, poi nome attivita'": {
+   "archi": 46,
+   "archi_diversi_da_prom": 0,
+   "identico_a_prom": true,
+   "archi_diversi_da_pm4py": 0,
+   "identico_a_pm4py": true
+  }
+ },
+ "archi_prom": 46,
+ "archi_pm4py": 46
+}

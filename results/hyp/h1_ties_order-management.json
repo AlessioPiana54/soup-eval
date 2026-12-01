@@ -1,0 +1,37 @@
+{
+ "dataset": "order-management",
+ "oggetti_con_eventi_simultanei": 94,
+ "oggetti": 10840,
+ "regole": {
+  "timestamp, poi ordine nel file": {
+   "archi": 225,
+   "archi_diversi_da_prom": 11,
+   "identico_a_prom": false,
+   "archi_diversi_da_pm4py": 0,
+   "identico_a_pm4py": true
+  },
+  "timestamp, poi id evento (stringa)": {
+   "archi": 225,
+   "archi_diversi_da_prom": 0,
+   "identico_a_prom": true,
+   "archi_diversi_da_pm4py": 11,
+   "identico_a_pm4py": false
+  },
+  "timestamp, poi ordine inverso del file": {
+   "archi": 221,
+   "archi_diversi_da_prom": 69,
+   "identico_a_prom": false,
+   "archi_diversi_da_pm4py": 73,
+   "identico_a_pm4py": false
+  },
+  "timestamp, poi nome attivita'": {
+   "archi": 225,
+   "archi_diversi_da_prom": 3,
+   "identico_a_prom": false,
+   "archi_diversi_da_pm4py": 8,
+   "identico_a_pm4py": false
+  }
+ },
+ "archi_prom": 225,
+ "archi_pm4py": 225
+}

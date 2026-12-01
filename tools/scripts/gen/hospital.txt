@@ -1,0 +1,2 @@
+log = import_ocel_2_0_from_json("<soup-eval>/datasets/converted/hospital.json");
+model = oc_pm_discovery(log);

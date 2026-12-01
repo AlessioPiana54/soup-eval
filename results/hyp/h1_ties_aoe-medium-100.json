@@ -1,0 +1,37 @@
+{
+ "dataset": "aoe-medium-100",
+ "oggetti_con_eventi_simultanei": 7955,
+ "oggetti": 40604,
+ "regole": {
+  "timestamp, poi ordine nel file": {
+   "archi": 24471,
+   "archi_diversi_da_prom": 16100,
+   "identico_a_prom": false,
+   "archi_diversi_da_pm4py": 0,
+   "identico_a_pm4py": true
+  },
+  "timestamp, poi id evento (stringa)": {
+   "archi": 23094,
+   "archi_diversi_da_prom": 0,
+   "identico_a_prom": true,
+   "archi_diversi_da_pm4py": 16100,
+   "identico_a_pm4py": false
+  },
+  "timestamp, poi ordine inverso del file": {
+   "archi": 24376,
+   "archi_diversi_da_prom": 26242,
+   "identico_a_prom": false,
+   "archi_diversi_da_pm4py": 29592,
+   "identico_a_pm4py": false
+  },
+  "timestamp, poi nome attivita'": {
+   "archi": 25570,
+   "archi_diversi_da_prom": 17380,
+   "identico_a_prom": false,
+   "archi_diversi_da_pm4py": 18214,
+   "identico_a_pm4py": false
+  }
+ },
+ "archi_prom": 23094,
+ "archi_pm4py": 24471
+}

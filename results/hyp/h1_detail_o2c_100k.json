@@ -1,0 +1,12 @@
+{
+ "dataset": "o2c_100k",
+ "eventi": 781276,
+ "archi_prom": 18,
+ "archi_pm4py": 18,
+ "solo_prom": [],
+ "solo_pm4py": [],
+ "n_event_couples_diversi": 0,
+ "somma_event_couples_prom": 1480257,
+ "somma_event_couples_pm4py": 1480257,
+ "diff_massime": []
+}

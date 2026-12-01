@@ -1,0 +1,14 @@
+{
+ "dataset": "o2c_100k",
+ "xmx": "16G",
+ "wall_s": 47.1,
+ "plugin_s": {
+  "Import OCEL 2.0 from JSON": 13.647,
+  "OC-PM Discovery": 26.721
+ },
+ "gc_pause_total_s": 10.79,
+ "gc_events": 213,
+ "full_gc": 6,
+ "gc_share_of_discovery": 0.4038,
+ "ok": true
+}

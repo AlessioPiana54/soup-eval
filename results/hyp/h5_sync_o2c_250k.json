@@ -1,0 +1,11 @@
+{
+ "dataset": "o2c_250k",
+ "campioni": 555,
+ "picco_motore": 12779.52,
+ "picco_db": 6136.832,
+ "somma_dei_picchi_singoli": 18916.4,
+ "picco_somma_simultanea": 14585.856,
+ "swap_massimo_usato_mib": 3719.578125,
+ "ram_vm_disponibile_minima_mib": 153.4296875,
+ "bench_tail": "-084326-v2-o2c_250k\", \"run\": 1, \"warmup\": false, \"ts\": \"2026-11-30T08:43:34\", \"ok\": true, \"phases\": {\"import\": 66.0381, \"rebuild\": 72.2123, \"ocdfg\": 628.5996, \"ocpn\": 325.1587}, \"peak_mem_mib\": {\"eval-v2-engine\": 12185.6, \"eval-v2-database\": 6204.4}, \"engine_mem_limit_mib\": null}\n[bench] scritto <soup-eval>\\results\\raw\\bench_20261130-084326-v2-o2c_250k.jsonl\n"
+}

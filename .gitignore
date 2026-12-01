@@ -1,0 +1,12 @@
+.env
+.venv*/
+__pycache__/
+*.pyc
+versions/
+datasets/raw/
+datasets/converted/
+datasets/synthetic/
+tools/dl/
+tools/prom/
+tools/scripts/classes/
+results/prom_model/

@@ -1,0 +1,695 @@
+{
+ "dataset": "aoe-medium-100",
+ "eventi": 188833,
+ "archi_prom": 23094,
+ "archi_pm4py": 24471,
+ "solo_prom": [
+  [
+   "Command Queue Archer",
+   "Command Queue Camel Scout",
+   "Match"
+  ],
+  [
+   "Command Queue Archer",
+   "Command Queue Camel Scout",
+   "Session"
+  ],
+  [
+   "Command Queue Archer",
+   "Command Queue Eagle Scout",
+   "Match"
+  ],
+  [
+   "Command Queue Archer",
+   "Command Queue Eagle Scout",
+   "Session"
+  ],
+  [
+   "Command Queue Archer",
+   "Command Queue Hand Cannoneer",
+   "Match"
+  ],
+  [
+   "Command Queue Archer",
+   "Command Queue Scorpion",
+   "Match"
+  ],
+  [
+   "Command Queue Archer",
+   "Command Research Forging",
+   "Match"
+  ],
+  [
+   "Command Queue Archer",
+   "Complete Build Monastery",
+   "Match"
+  ],
+  [
+   "Command Queue Archer",
+   "Complete Build Palisade Gate",
+   "Match"
+  ],
+  [
+   "Command Queue Archer",
+   "Complete Build Watch Tower",
+   "Match"
+  ],
+  [
+   "Command Queue Archer",
+   "Complete Queue Longbowman",
+   "Match"
+  ],
+  [
+   "Command Queue Archer",
+   "Complete Research Ballistics",
+   "Session"
+  ],
+  [
+   "Command Queue Archer",
+   "Complete Research Bloodlines",
+   "Match"
+  ],
+  [
+   "Command Queue Battering Ram",
+   "Command Queue Monk",
+   "Match"
+  ],
+  [
+   "Command Queue Battering Ram",
+   "Command Queue Spearman",
+   "Session"
+  ],
+  [
+   "Command Queue Battering Ram",
+   "Complete Queue Battering Ram",
+   "Match"
+  ],
+  [
+   "Command Queue Battering Ram",
+   "Complete Research Ballistics",
+   "Match"
+  ],
+  [
+   "Command Queue Battle Elephant",
+   "Command Queue Camel Scout",
+   "Match"
+  ],
+  [
+   "Command Queue Battle Elephant",
+   "Command Queue Villager",
+   "Session"
+  ],
+  [
+   "Command Queue Battle Elephant",
+   "Complete Queue Knight",
+   "Session"
+  ],
+  [
+   "Command Queue Battle Elephant",
+   "Complete Research Husbandry",
+   "Session"
+  ],
+  [
+   "Command Queue Battle Elephant",
+   "Complete Research Husbandry",
+   "Stable"
+  ],
+  [
+   "Command Queue Battle Elephant",
+   "Start Build Farm",
+   "Match"
+  ],
+  [
+   "Command Queue Berserk",
+   "Complete Queue Berserk",
+   "Match"
+  ],
+  [
+   "Command Queue Bombard Cannon",
+   "Command Queue Spearman",
+   "Match"
+  ],
+  [
+   "Command Queue Bombard Cannon",
+   "Command Queue Villager",
+   "Match"
+  ],
+  [
+   "Command Queue Bombard Cannon",
+   "Command Queue Villager",
+   "Session"
+  ],
+  [
+   "Command Queue Bombard Cannon",
+   "Complete Queue Scorpion",
+   "Siege Workshop"
+  ],
+  [
+   "Command Queue Bombard Cannon",
+   "Start Build Stable",
+   "Match"
+  ],
+  [
+   "Command Queue Boyar",
+   "Complete Queue Archer",
+   "Match"
+  ],
+  [
+   "Command Queue Boyar",
+   "Start Build Farm",
+   "Session"
+  ],
+  [
+   "Command Queue Camel Scout",
+   "Command Queue Battering Ram",
+   "Match"
+  ],
+  [
+   "Command Queue Camel Scout",
+   "Command Queue Spearman",
+   "Session"
+  ],
+  [
+   "Command Queue Camel Scout",
+   "Command Queue Steppe Lancer",
+   "Match"
+  ],
+  [
+   "Command Queue Camel Scout",
+   "Command Research Hand Cart",
+   "Match"
+  ],
+  [
+   "Command Queue Camel Scout",
+   "Command Research Husbandry",
+   "Match"
+  ],
+  [
+   "Command Queue Camel Scout",
+   "Complete Build Mill",
+   "Match"
+  ],
+  [
+   "Command Queue Camel Scout",
+   "Complete Build Stable",
+   "Match"
+  ],
+  [
+   "Command Queue Camel Scout",
+   "Complete Research Blast Furnace",
+   "Session"
+  ],
+  [
+   "Command Queue Camel Scout",
+   "Complete Research Bloodlines",
+   "Match"
+  ],
+  [
+   "Command Queue Camel Scout",
+   "Complete Research Castle Age",
+   "Match"
+  ],
+  [
+   "Command Queue Camel Scout",
+   "Complete Research Chemistry",
+   "Match"
+  ],
+  [
+   "Command Queue Camel Scout",
+   "Complete Research Chemistry",
+   "Session"
+  ],
+  [
+   "Command Queue Camel Scout",
+   "Complete Research Husbandry",
+   "Match"
+  ],
+  [
+   "Command Queue Camel Scout",
+   "Start Build Blacksmith",
+   "Match"
+  ],
+  [
+   "Command Queue Camel Scout",
+   "Start Build Gate",
+   "Match"
+  ],
+  [
+   "Command Queue Camel Scout",
+   "Start Build Mining Camp",
+   "Match"
+  ],
+  [
+   "Command Queue Camel Scout",
+   "Start Build Monastery",
+   "Match"
+  ],
+  [
+   "Command Queue Camel Scout",
+   "Start Build Outpost",
+   "Match"
+  ],
+  [
+   "Command Queue Cataphract",
+   "Command Queue Villager",
+   "Match"
+  ]
+ ],
+ "solo_pm4py": [
+  [
+   "Command Queue Archer",
+   "Command Queue Trebuchet",
+   "Match"
+  ],
+  [
+   "Command Queue Archer",
+   "Command Research Bodkin Arrow",
+   "Session"
+  ],
+  [
+   "Command Queue Archer",
+   "Command Research Light Cavalry",
+   "Match"
+  ],
+  [
+   "Command Queue Archer",
+   "Command Research Squires",
+   "Match"
+  ],
+  [
+   "Command Queue Archer",
+   "Complete Build Barracks",
+   "Match"
+  ],
+  [
+   "Command Queue Archer",
+   "Complete Build Castle",
+   "Session"
+  ],
+  [
+   "Command Queue Archer",
+   "Complete Build Town Center",
+   "Match"
+  ],
+  [
+   "Command Queue Archer",
+   "Complete Queue Boyar",
+   "Match"
+  ],
+  [
+   "Command Queue Archer",
+   "Complete Queue Cavalry Archer",
+   "Match"
+  ],
+  [
+   "Command Queue Archer",
+   "Complete Queue Hand Cannoneer",
+   "Session"
+  ],
+  [
+   "Command Queue Archer",
+   "Complete Research Crossbowman",
+   "Archery Range"
+  ],
+  [
+   "Command Queue Archer",
+   "Complete Research Crossbowman",
+   "Session"
+  ],
+  [
+   "Command Queue Archer",
+   "Complete Research Feudal Age",
+   "Match"
+  ],
+  [
+   "Command Queue Archer",
+   "Complete Research Feudal Age",
+   "Session"
+  ],
+  [
+   "Command Queue Archer",
+   "Complete Research Horse Collar",
+   "Match"
+  ],
+  [
+   "Command Queue Archer",
+   "Complete Research Horse Collar",
+   "Session"
+  ],
+  [
+   "Command Queue Archer",
+   "Complete Research Pikeman",
+   "Match"
+  ],
+  [
+   "Command Queue Archer",
+   "Complete Research Pikeman",
+   "Session"
+  ],
+  [
+   "Command Queue Archer",
+   "Complete Research Town Watch",
+   "Match"
+  ],
+  [
+   "Command Queue Archer",
+   "Complete Research Town Watch",
+   "Session"
+  ],
+  [
+   "Command Queue Archer",
+   "Complete Research Wheelbarrow",
+   "Match"
+  ],
+  [
+   "Command Queue Archer",
+   "Complete Research Wheelbarrow",
+   "Session"
+  ],
+  [
+   "Command Queue Archer",
+   "Start Build Siege Workshop",
+   "Session"
+  ],
+  [
+   "Command Queue Archer",
+   "Start Queue Camel Scout",
+   "Session"
+  ],
+  [
+   "Command Queue Archer",
+   "Start Queue Monk",
+   "Match"
+  ],
+  [
+   "Command Queue Archer",
+   "Start Queue Scout Cavalry",
+   "Match"
+  ],
+  [
+   "Command Queue Archer",
+   "Start Queue Skirmisher",
+   "Archery Range"
+  ],
+  [
+   "Command Queue Archer",
+   "Start Queue Skirmisher",
+   "Session"
+  ],
+  [
+   "Command Queue Archer",
+   "Start Queue Villager",
+   "Match"
+  ],
+  [
+   "Command Queue Archer",
+   "Start Queue Villager",
+   "Session"
+  ],
+  [
+   "Command Queue Archer",
+   "Start Research Bloodlines",
+   "Match"
+  ],
+  [
+   "Command Queue Archer",
+   "Start Research Bloodlines",
+   "Session"
+  ],
+  [
+   "Command Queue Archer",
+   "Start Research Castle Age",
+   "Match"
+  ],
+  [
+   "Command Queue Archer",
+   "Start Research Husbandry",
+   "Match"
+  ],
+  [
+   "Command Queue Archer",
+   "Start Research Thumb Ring",
+   "Archery Range"
+  ],
+  [
+   "Command Queue Archer",
+   "Start Research Thumb Ring",
+   "Match"
+  ],
+  [
+   "Command Queue Archer",
+   "Start Research Thumb Ring",
+   "Session"
+  ],
+  [
+   "Command Queue Battering Ram",
+   "Command Queue Mangonel",
+   "Match"
+  ],
+  [
+   "Command Queue Battering Ram",
+   "Command Queue Mangonel",
+   "Session"
+  ],
+  [
+   "Command Queue Battering Ram",
+   "Complete Build Archery Range",
+   "Match"
+  ],
+  [
+   "Command Queue Battering Ram",
+   "Complete Build Farm",
+   "Match"
+  ],
+  [
+   "Command Queue Battering Ram",
+   "Complete Build Farm",
+   "Session"
+  ],
+  [
+   "Command Queue Battering Ram",
+   "Complete Queue Monk",
+   "Match"
+  ],
+  [
+   "Command Queue Battering Ram",
+   "Complete Queue Monk",
+   "Session"
+  ],
+  [
+   "Command Queue Battering Ram",
+   "Complete Queue Scout Cavalry",
+   "Match"
+  ],
+  [
+   "Command Queue Battering Ram",
+   "Start Build Stable",
+   "Match"
+  ],
+  [
+   "Command Queue Battering Ram",
+   "Start Queue Mangonel",
+   "Match"
+  ],
+  [
+   "Command Queue Battering Ram",
+   "Start Queue Mangonel",
+   "Session"
+  ],
+  [
+   "Command Queue Battering Ram",
+   "Start Queue Mangonel",
+   "Siege Workshop"
+  ],
+  [
+   "Command Queue Battle Elephant",
+   "Command Queue Knight",
+   "Match"
+  ]
+ ],
+ "n_event_couples_diversi": 7509,
+ "somma_event_couples_prom": 707191,
+ "somma_event_couples_pm4py": 707183,
+ "diff_massime": [
+  {
+   "arco": [
+    "Start Queue Villager",
+    "Start Queue Villager",
+    "Match"
+   ],
+   "prom": 27,
+   "pm4py": 2829
+  },
+  {
+   "arco": [
+    "Start Queue Villager",
+    "Complete Queue Villager",
+    "Match"
+   ],
+   "prom": 6346,
+   "pm4py": 3719
+  },
+  {
+   "arco": [
+    "Complete Queue Villager",
+    "Complete Queue Villager",
+    "Match"
+   ],
+   "prom": 516,
+   "pm4py": 3104
+  },
+  {
+   "arco": [
+    "Complete Queue Villager",
+    "Start Queue Villager",
+    "Match"
+   ],
+   "prom": 20595,
+   "pm4py": 18472
+  },
+  {
+   "arco": [
+    "Start Queue Villager",
+    "Complete Queue Villager",
+    "Session"
+   ],
+   "prom": 5372,
+   "pm4py": 3785
+  },
+  {
+   "arco": [
+    "Start Queue Villager",
+    "Start Queue Villager",
+    "Session"
+   ],
+   "prom": 22,
+   "pm4py": 1579
+  },
+  {
+   "arco": [
+    "Start Queue Spearman",
+    "Start Queue Spearman",
+    "Match"
+   ],
+   "prom": 1,
+   "pm4py": 1541
+  },
+  {
+   "arco": [
+    "Complete Queue Spearman",
+    "Complete Queue Spearman",
+    "Match"
+   ],
+   "prom": 156,
+   "pm4py": 1683
+  },
+  {
+   "arco": [
+    "Start Queue Spearman",
+    "Start Queue Spearman",
+    "Session"
+   ],
+   "prom": 1,
+   "pm4py": 1525
+  },
+  {
+   "arco": [
+    "Start Queue Spearman",
+    "Complete Queue Spearman",
+    "Match"
+   ],
+   "prom": 1715,
+   "pm4py": 199
+  },
+  {
+   "arco": [
+    "Complete Queue Spearman",
+    "Complete Queue Spearman",
+    "Session"
+   ],
+   "prom": 171,
+   "pm4py": 1674
+  },
+  {
+   "arco": [
+    "Start Queue Spearman",
+    "Complete Queue Spearman",
+    "Session"
+   ],
+   "prom": 1976,
+   "pm4py": 492
+  },
+  {
+   "arco": [
+    "Complete Queue Spearman",
+    "Start Queue Spearman",
+    "Match"
+   ],
+   "prom": 4182,
+   "pm4py": 2700
+  },
+  {
+   "arco": [
+    "Start Queue Scout Cavalry",
+    "Start Queue Scout Cavalry",
+    "Match"
+   ],
+   "prom": 1,
+   "pm4py": 1465
+  },
+  {
+   "arco": [
+    "Command Queue Villager",
+    "Start Queue Villager",
+    "Villager"
+   ],
+   "prom": 21209,
+   "pm4py": 19756
+  },
+  {
+   "arco": [
+    "Start Queue Villager",
+    "Command Queue Villager",
+    "Villager"
+   ],
+   "prom": 1,
+   "pm4py": 1452
+  },
+  {
+   "arco": [
+    "Complete Queue Spearman",
+    "Start Queue Spearman",
+    "Session"
+   ],
+   "prom": 4183,
+   "pm4py": 2732
+  },
+  {
+   "arco": [
+    "Command Queue Villager",
+    "Complete Queue Villager",
+    "Villager"
+   ],
+   "prom": 1,
+   "pm4py": 1437
+  },
+  {
+   "arco": [
+    "Start Queue Villager",
+    "Complete Queue Villager",
+    "Villager"
+   ],
+   "prom": 22561,
+   "pm4py": 21129
+  },
+  {
+   "arco": [
+    "Complete Queue Scout Cavalry",
+    "Complete Queue Scout Cavalry",
+    "Match"
+   ],
+   "prom": 95,
+   "pm4py": 1518
+  }
+ ]
+}
