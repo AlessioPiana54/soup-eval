@@ -1,13 +1,15 @@
 # Neo4j 5.26 Community per ocean-lib standalone (un solo database, nessun APOC/GDS richiesto da ocean-lib).
 # Uso: docker compose -p soup-eval-neo4j --env-file .env -f compose/neo4j-community.yaml up -d
 # Bolt su 127.0.0.1:7690 (non 7687, per non confliggere con Memgraph/v1.0); browser su 7475. Password in soup-eval/.env (non stamparla).
+# Heap 10 GB: il tetto di memoria per transazione di Neo4j (dbms.memory.transaction.total.max) e' il 70% dello heap; con 4 GB (2,8 GiB per transazione)
+# il caricamento di ocean-lib su om_x50 falliva con MemoryPoolOutOfMemoryError anche con la RAM della VM libera. Con 8 GB la stessa run completa.
 services:
   neo4j:
     image: neo4j:5.26-community
     container_name: eval-neo4j
     environment:
       - NEO4J_AUTH=neo4j/${NEO4J_EVAL_PASSWORD:?missing in .env}
-      - NEO4J_server_memory_heap_max__size=4G
+      - NEO4J_server_memory_heap_max__size=${NEO4J_HEAP_GB:-10}G
       - NEO4J_server_memory_pagecache_size=2G
       - NEO4J_server_directories_import=/datasets
     ports:

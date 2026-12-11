@@ -49,6 +49,38 @@ scripts/stack.sh <v1|v2> <build|up|down|logs|stats>
 Le prove di scala usano `scripts/stress.py` e gli orchestratori `pipeline_stress.py` e `pipeline_prom24.py`; le verifiche delle ipotesi sono gli script `exp_h*.py`, `check_graph.py` e `prom_vs_pm4py.py`.
 `make_report.py` rimanda ad alcuni appunti interni non pubblicati: il documento dei dati già generato è in `results/DOCUMENTO-DATI.md`.
 
+## Confronto OCEAN su più dimensioni (ocean-lib e SOUP Studio)
+
+Per misurare come scalano l'aggregazione OCEAN di ocean-lib (Neo4j) e quella di SOUP Studio (`ocean_aggregation`, Memgraph) servono dati identici per i due strumenti. `scripts/gen_ocean_scale.py` parte dai CSV di ocean-lib in `versions/ocean-lib/datasets/` e produce, per ogni nome, la cartella per ocean-lib (`datasets/ocean_scale/<nome>/`) e l'OCEL 2.0 JSON per SOUP Studio (`datasets/synthetic/<nome>.json`).
+
+```
+# order-management replicato k volte (om_x1 = originale; stessi passi di aggregazione a ogni k)
+for k in 1 5 10 25 50; do python scripts/gen_ocean_scale.py --src order-management --factor $k --name om_x$k; done
+# p2p di ocean-lib (SAP), convertito in OCEL per SOUP Studio
+python scripts/gen_ocean_scale.py --src p2p --factor 1 --name ocean_p2p
+```
+
+La copia c-esima aggiunge il suffisso `_r<c>` a eventi, ordini, articoli e pacchi e sposta i timestamp oltre la fine della copia precedente; clienti, dipendenti e prodotti sono condivisi. Il JSON è ricavato dai CSV e non contiene le relazioni oggetto-oggetto, che ocean-lib non legge: il punto `om_x1` non coincide quindi con la serie su `order-management` (OCEL originale).
+
+Prima di ogni serie si controlla il setup (ambienti, cloni, dataset, Docker, container estranei):
+
+```
+python scripts/check_setup.py [--with-v2-stack]
+```
+
+Le serie si lanciano da `bench.py` (una per strumento e dataset, 5 run):
+
+```
+# ocean-lib su Neo4j (avviare eval-neo4j da compose/)
+.venv-bench/Scripts/python.exe scripts/bench.py --tool ocean --dataset om_x5 --mode cold --final
+# SOUP Studio su Memgraph (stack v2 avviato); --tag ocean come per le serie esistenti
+.venv-bench/Scripts/python.exe scripts/bench.py --tool v2 --v2-path oced --tag ocean --dataset om_x5 --mode cold --final
+# warm di SOUP Studio con pausa per il garbage collector di Memgraph
+.venv-bench/Scripts/python.exe scripts/bench.py --tool v2 --v2-path oced --tag ocean-pausa --dataset om_x5 --mode warm --pause 150 --final
+```
+
+Serie complete (5 cold + 5 warm per dataset e per software, ferma al primo fallimento): `scripts/matrix/run_ocean_scala.sh`. Tabella finale (media dei tempi e picco di RAM): `python scripts/tabella_ocean_scala.py`. Prova di rottura, con lo stesso metodo delle altre (scala grossolana crescente fino al primo fallimento, poi bisezione fino a 50.000 ordini di scarto; una copia di `order-management` = 2.000 ordini, quindi `om_x25` = 50.000): `python scripts/pipeline_stress_ocean.py [--tools ocean memgraph neo4j]`.
+
 ## Note
 
 - Il driver legge la password di Neo4j da `.env` (`NEO4J_EVAL_PASSWORD`); non va mai inserita nei file.
