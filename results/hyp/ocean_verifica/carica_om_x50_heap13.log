@@ -1,0 +1,116 @@
+Loading Events and Entities...
+All LOAD queries executed successfully.
+Creating indexes...
+All INDEX queries executed successfully.
+Executing CORR query...
+CORR query executed successfully.
+Executing DF query...
+DF query executed successfully.
+Executing CORR query...
+CORR query executed successfully.
+Executing DF query...
+DF query executed successfully.
+Executing CORR query...
+CORR query executed successfully.
+Executing DF query...
+DF query executed successfully.
+Executing CORR query...
+CORR query executed successfully.
+Executing DF query...
+DF query executed successfully.
+Executing CORR query...
+CORR query executed successfully.
+Executing DF query...
+DF query executed successfully.
+Executing CORR query...
+CORR query executed successfully.
+Executing DF query...
+DF query executed successfully.
+Error executing query: {code: Neo.TransientError.General.MemoryPoolOutOfMemoryError} {message: The allocation of an extra 198.6 MiB would use more than the limit 9.1 GiB. Currently using 8.9 GiB. dbms.memory.transaction.total.max threshold reached}
+Number of initial not aggregated nodes: Events: 1050400 | Entities: 539403
+Number of initial not aggregated nodes: Events: 1050400 | Entities: 539403
+Executing node aggregation query for AggrStep(aggr_type='ENTITIES', ent_type='customers', group_by=['id'], where=None, attr_aggrs=[])...
+Cypher Query: MATCH (n:Entity)
+WHERE n.Type = 'customers'
+WITH n.id AS id, n.Type AS Type, COLLECT(n) AS nodes
+WITH nodes, Type, COALESCE(id, "null") AS val
+MERGE (c:Class { Name: val, Type: Type, Origin: "Entity", ID: randomUUID(), Agg: "id", Where: ''})
+WITH c, nodes
+    UNWIND nodes AS n
+    MERGE (n)-[:OBS]->(c)
+Finished node aggregation step.
+Node aggregation query executed successfully
+Number of final not aggregated nodes: Events: 1050400 | Entities: 539388
+| AGGREGATION: AggrStep(aggr_type='ENTITIES', ent_type='customers', group_by=['id'], where=None, attr_aggrs=[]) | TIME: 0.23270964622497559 s |
+Number of initial not aggregated nodes: Events: 1050400 | Entities: 539388
+Executing node aggregation query for AggrStep(aggr_type='ENTITIES', ent_type='orders', group_by=['Type'], where='price >= 1000', attr_aggrs=[AttrAggr(name='price', function=<AggregationFunction.AVG: 'AVG'>)])...
+Cypher Query: MATCH (n:Entity)
+WHERE n.Type = 'orders'
+ AND n.price >= 1000
+WITH n.Type AS Type, COLLECT(n) AS nodes
+WITH nodes, Type, COALESCE(Type, "null") AS val
+MERGE (c:Class { Name: val, Type: Type, Origin: "Entity", ID: randomUUID(), Agg: "Type", Where: 'price >= 1000'})
+WITH c, nodes
+    UNWIND nodes AS n
+    MERGE (n)-[:OBS]->(c)
+Finished node aggregation step.
+Executing node attribute aggregation ...
+Attribute aggregation query executed successfully.
+Node aggregation query executed successfully
+Number of final not aggregated nodes: Events: 1050400 | Entities: 466288
+| AGGREGATION: AggrStep(aggr_type='ENTITIES', ent_type='orders', group_by=['Type'], where='price >= 1000', attr_aggrs=[AttrAggr(name='price', function=<AggregationFunction.AVG: 'AVG'>)]) | TIME: 1.2918908596038818 s |
+Number of initial not aggregated nodes: Events: 1050400 | Entities: 466288
+Executing node aggregation query for AggrStep(aggr_type='ENTITIES', ent_type='orders', group_by=['Type'], where='price < 1000', attr_aggrs=[AttrAggr(name='price', function=<AggregationFunction.AVG: 'AVG'>)])...
+Cypher Query: MATCH (n:Entity)
+WHERE n.Type = 'orders'
+ AND n.price < 1000
+WITH n.Type AS Type, COLLECT(n) AS nodes
+WITH nodes, Type, COALESCE(Type, "null") AS val
+MERGE (c:Class { Name: val, Type: Type, Origin: "Entity", ID: randomUUID(), Agg: "Type", Where: 'price < 1000'})
+WITH c, nodes
+    UNWIND nodes AS n
+    MERGE (n)-[:OBS]->(c)
+Finished node aggregation step.
+Executing node attribute aggregation ...
+Attribute aggregation query executed successfully.
+Node aggregation query executed successfully
+Number of final not aggregated nodes: Events: 1050400 | Entities: 439388
+| AGGREGATION: AggrStep(aggr_type='ENTITIES', ent_type='orders', group_by=['Type'], where='price < 1000', attr_aggrs=[AttrAggr(name='price', function=<AggregationFunction.AVG: 'AVG'>)]) | TIME: 0.4472215175628662 s |
+Number of initial not aggregated nodes: Events: 1050400 | Entities: 439388
+Executing node aggregation query for AggrStep(aggr_type='EVENTS', ent_type=None, group_by=['type'], where=None, attr_aggrs=[])...
+Cypher Query: MATCH (n:Event)
+
+OPTIONAL MATCH (n)-[:CORR]->(:Entity {Type: 'orders'})-[:OBS]->(c0:Class)
+OPTIONAL MATCH (n)-[:CORR]->(:Entity {Type: 'customers'})-[:OBS]->(c1:Class)
+WITH n, c0, c1
+, COALESCE(n.type, 'null') AS rawEventName, COALESCE(c0.ID, "null") AS resolvedorders, COALESCE(c0.Name, "null") AS entNameorders, COALESCE(c1.ID, "null") AS resolvedcustomers, COALESCE(c1.Name, "null") AS entNamecustomers
+WITH rawEventName, rawEventName + "_" + resolvedorders + "_" + resolvedcustomers AS val, entNameorders + "_" + entNamecustomers as corrEntName, COLLECT(n) AS nodes
+
+        MERGE (c:Class { CompositeID: val, Origin: "Event", ID: randomUUID(), Agg: "type",
+        Name: rawEventName, Where: '', CorrEntName: corrEntName
+        })
+        
+WITH c, nodes
+    UNWIND nodes AS n
+    MERGE (n)-[:OBS]->(c)
+Finished node aggregation step.
+Node aggregation query executed successfully
+Number of final not aggregated nodes: Events: 0 | Entities: 439388
+| AGGREGATION: AggrStep(aggr_type='EVENTS', ent_type=None, group_by=['type'], where=None, attr_aggrs=[]) | TIME: 19.30642867088318 s |
+Number of initial not aggregated nodes: Events: 0 | Entities: 439388
+Finalizing Class nodes ...
+Node finalization aggregation query executed successfully.
+Number of final not aggregated nodes: Events: 0 | Entities: 0
+| AGGREGATION: FINALIZATION | TIME: 4.348037481307983 s |
+Node aggregation query executed successfully.
+Number of final not aggregated nodes: Events: 0 | Entities: 0
+| AGGREGATION: TOTAL | TIME: 44.04227662086487 s |
+Number of initial not aggregated nodes: Events: 0 | Entities: 0
+Inferring relationships ...
+Relationships inferred successfully.
+Number of final not aggregated nodes: Events: 0 | Entities: 0
+| AGGREGATION: RELATIONSHIPS | TIME: 45.19407606124878 s |
+Received notification from DBMS server: {severity: WARNING} {code: Neo.ClientNotification.Statement.UnknownRelationshipTypeWarning} {category: UNRECOGNIZED} {title: The provided relationship type is not in the database.} {description: One of the relationship types in your query is not available in the database, make sure you didn't misspell it or that the label is available when you run this statement in your application (the missing relationship type is: OBS)} {position: line: 3, column: 32, offset: 56} for query: '\n        MATCH (n:Event)\n        WHERE NOT EXISTS((n)-[:OBS]->())\n        RETURN COUNT(n) AS count\n        '
+Received notification from DBMS server: {severity: WARNING} {code: Neo.ClientNotification.Statement.UnknownRelationshipTypeWarning} {category: UNRECOGNIZED} {title: The provided relationship type is not in the database.} {description: One of the relationship types in your query is not available in the database, make sure you didn't misspell it or that the label is available when you run this statement in your application (the missing relationship type is: OBS)} {position: line: 3, column: 32, offset: 57} for query: '\n        MATCH (n:Entity)\n        WHERE NOT EXISTS((n)-[:OBS]->())\n        RETURN COUNT(n) AS count\n        '
+Received notification from DBMS server: {severity: WARNING} {code: Neo.ClientNotification.Statement.UnknownRelationshipTypeWarning} {category: UNRECOGNIZED} {title: The provided relationship type is not in the database.} {description: One of the relationship types in your query is not available in the database, make sure you didn't misspell it or that the label is available when you run this statement in your application (the missing relationship type is: OBS)} {position: line: 3, column: 32, offset: 56} for query: '\n        MATCH (n:Event)\n        WHERE NOT EXISTS((n)-[:OBS]->())\n        RETURN COUNT(n) AS count\n        '
+Received notification from DBMS server: {severity: WARNING} {code: Neo.ClientNotification.Statement.UnknownRelationshipTypeWarning} {category: UNRECOGNIZED} {title: The provided relationship type is not in the database.} {description: One of the relationship types in your query is not available in the database, make sure you didn't misspell it or that the label is available when you run this statement in your application (the missing relationship type is: OBS)} {position: line: 3, column: 32, offset: 57} for query: '\n        MATCH (n:Entity)\n        WHERE NOT EXISTS((n)-[:OBS]->())\n        RETURN COUNT(n) AS count\n        '

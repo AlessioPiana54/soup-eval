@@ -1,0 +1,16 @@
+# SOLO per la verifica del limite di caricamento (waitress: max_request_body_size di default 1 GiB, non impostabile da ambiente).
+# Come v2.override.yaml, ma monta un wsgi.py identico a quello del tag v2.0 salvo max_request_body_size=8 GiB. Non usare per le misure ufficiali.
+services:
+  angular:
+    container_name: eval-v2-app
+  flask:
+    container_name: eval-v2-engine
+    ports: !override
+      - "127.0.0.1:18080:8080"
+      - "127.0.0.1:18081:8081"
+    volumes:
+      - C:/Users/aless/Desktop/soup-plugin-based/soup-eval/compose/verifica_upload/wsgi.py:/srv/soup-server/wsgi.py:ro
+  memgraph:
+    container_name: eval-v2-database
+  lab:
+    container_name: eval-v2-lab

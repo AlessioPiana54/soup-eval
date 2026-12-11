@@ -1,0 +1,36 @@
+om_x50 esito 0 215 s
+CORR query executed successfully.
+DF query executed successfully.
+CORR query executed successfully.
+DF query executed successfully.
+CORR query executed successfully.
+Error executing query: {code: Neo.TransientError.General.MemoryPoolOutOfMemoryError} {message: The allocation of an extra 45.6 MiB would use more than the limit 7.0 GiB. Currently using 7.0 GiB. dbms.memory.transaction.total.max threshold reached}
+DF query executed successfully.
+CORR query executed successfully.
+DF query executed successfully.
+CORR query executed successfully.
+DF query executed successfully.
+CORR query executed successfully.
+DF query executed successfully.
+Error executing query: {code: Neo.TransientError.General.MemoryPoolOutOfMemoryError} {message: The allocation of an extra 2.0 MiB would use more than the limit 7.0 GiB. Currently using 7.0 GiB. dbms.memory.transaction.total.max threshold reached}
+Node aggregation query executed successfully
+Attribute aggregation query executed successfully.
+Node aggregation query executed successfully
+Attribute aggregation query executed successfully.
+Node aggregation query executed successfully
+Node aggregation query executed successfully
+Node finalization aggregation query executed successfully.
+Node aggregation query executed successfully.
+tipo, n
+"customers", 200000
+"employees", 874600
+"orders", 328300
+"packages", 184750
+"products", 2734850
+
+tipo, n
+"customers", 199985
+"employees", 874582
+"orders", 228300
+"packages", 128350
+

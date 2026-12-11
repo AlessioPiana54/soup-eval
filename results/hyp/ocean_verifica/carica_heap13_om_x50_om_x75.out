@@ -1,0 +1,73 @@
+om_x50 esito 0 338 s
+CORR query executed successfully.
+DF query executed successfully.
+CORR query executed successfully.
+DF query executed successfully.
+CORR query executed successfully.
+DF query executed successfully.
+CORR query executed successfully.
+DF query executed successfully.
+CORR query executed successfully.
+DF query executed successfully.
+CORR query executed successfully.
+DF query executed successfully.
+Error executing query: {code: Neo.TransientError.General.MemoryPoolOutOfMemoryError} {message: The allocation of an extra 198.6 MiB would use more than the limit 9.1 GiB. Currently using 8.9 GiB. dbms.memory.transaction.total.max threshold reached}
+Node aggregation query executed successfully
+Attribute aggregation query executed successfully.
+Node aggregation query executed successfully
+Attribute aggregation query executed successfully.
+Node aggregation query executed successfully
+Node aggregation query executed successfully
+Node finalization aggregation query executed successfully.
+Node aggregation query executed successfully.
+tipo, n
+"customers", 200000
+"employees", 874600
+"items", 3046750
+"orders", 328300
+"packages", 184750
+"products", 2734850
+
+tipo, n
+"customers", 199985
+"employees", 874582
+"items", 2663800
+"orders", 228300
+"packages", 128350
+
+om_x75 esito 0 347 s
+CORR query executed successfully.
+DF query executed successfully.
+CORR query executed successfully.
+DF query executed successfully.
+CORR query executed successfully.
+Error executing query: {code: Neo.TransientError.General.MemoryPoolOutOfMemoryError} {message: The allocation of an extra 2.0 MiB would use more than the limit 9.1 GiB. Currently using 9.1 GiB. dbms.memory.transaction.total.max threshold reached}
+DF query executed successfully.
+CORR query executed successfully.
+DF query executed successfully.
+CORR query executed successfully.
+DF query executed successfully.
+CORR query executed successfully.
+DF query executed successfully.
+Error executing query: {code: Neo.TransientError.General.MemoryPoolOutOfMemoryError} {message: The allocation of an extra 2.0 MiB would use more than the limit 9.1 GiB. Currently using 9.1 GiB. dbms.memory.transaction.total.max threshold reached}
+Node aggregation query executed successfully
+Attribute aggregation query executed successfully.
+Node aggregation query executed successfully
+Attribute aggregation query executed successfully.
+Node aggregation query executed successfully
+Node aggregation query executed successfully
+Node finalization aggregation query executed successfully.
+Node aggregation query executed successfully.
+tipo, n
+"customers", 300000
+"employees", 1311900
+"orders", 492450
+"packages", 277125
+"products", 4102275
+
+tipo, n
+"customers", 299985
+"employees", 1311882
+"orders", 342450
+"packages", 192525
+

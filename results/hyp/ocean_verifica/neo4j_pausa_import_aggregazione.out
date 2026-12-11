@@ -1,0 +1,16 @@
+### PAUSA=0
+om_x1 import HTTP 201 4.9 s
+pausa tra import e aggregazione: 0.0 s
+aggregazione HTTP 201 27.6 s
+### PAUSA=90
+om_x1 import HTTP 201 5.1 s
+pausa tra import e aggregazione: 90.0 s
+aggregazione HTTP 201 1.6 s
+### PAUSA=0
+om_x1 import HTTP 201 5.0 s
+pausa tra import e aggregazione: 0.0 s
+aggregazione HTTP 201 42.8 s
+### PAUSA=90
+om_x1 import HTTP 201 7.1 s
+pausa tra import e aggregazione: 90.0 s
+aggregazione HTTP 201 2.0 s

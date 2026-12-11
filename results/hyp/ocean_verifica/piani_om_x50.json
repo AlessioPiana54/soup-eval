@@ -1,0 +1,273 @@
+{
+ "conteggi": {
+  "nodi": 2029279,
+  "relazioni": 7525778,
+  "class": 439476,
+  "event": 1050400,
+  "entity": 539403
+ },
+ "df_c_query": "\n        MATCH ( c1 : Class ) <-[:OBS]- ( e1 : Event ) -[df]-> ( e2 : Event ) -[:OBS]-> ( c2 : Class )\n        WHERE type(df) CONTAINS 'DF'\n        WITH df.Type as EType, c1, COUNT(df) AS df_freq, c2\n        MERGE ( c1 ) -[rel2:DF_C {Type:EType}]-> ( c2 ) \n        ON CREATE SET rel2.count=df_freq\n        ",
+ "df_c_piano": {
+  "operatorType": "ProduceResults@neo4j",
+  "args": {
+   "Details": "",
+   "EstimatedRows": 1020.5544169284899
+  },
+  "children": [
+   {
+    "operatorType": "EmptyResult@neo4j",
+    "args": {
+     "EstimatedRows": 1020.5544169284899
+    },
+    "children": [
+     {
+      "operatorType": "Apply@neo4j",
+      "args": {
+       "EstimatedRows": 1020.5544169284899
+      },
+      "children": [
+       {
+        "operatorType": "EagerAggregation@neo4j",
+        "args": {
+         "Details": "df.Type AS EType, c1, c2, COUNT(df) AS df_freq",
+         "EstimatedRows": 1020.5544169284899
+        },
+        "children": [
+         {
+          "operatorType": "Filter@neo4j",
+          "args": {
+           "Details": "NOT anon_1 = anon_0 AND NOT df = anon_0 AND c1:Class",
+           "EstimatedRows": 1041531.31791225
+          },
+          "children": [
+           {
+            "operatorType": "Expand(All)@neo4j",
+            "args": {
+             "Details": "(e1)-[anon_0:OBS]->(c1)",
+             "EstimatedRows": 1062678.6224999998
+            },
+            "children": [
+             {
+              "operatorType": "Filter@neo4j",
+              "args": {
+               "Details": "type(df) CONTAINS $autostring_0 AND NOT anon_1 = df AND e1:Event",
+               "EstimatedRows": 1062678.6224999998
+              },
+              "children": [
+               {
+                "operatorType": "Expand(All)@neo4j",
+                "args": {
+                 "Details": "(e2)<-[df]-(e1)",
+                 "EstimatedRows": 1431217.0
+                },
+                "children": [
+                 {
+                  "operatorType": "Filter@neo4j",
+                  "args": {
+                   "Details": "e2:Event",
+                   "EstimatedRows": 1050400.0
+                  },
+                  "children": [
+                   {
+                    "operatorType": "Expand(All)@neo4j",
+                    "args": {
+                     "Details": "(c2)<-[anon_1:OBS]-(e2)",
+                     "EstimatedRows": 1589803.0
+                    },
+                    "children": [
+                     {
+                      "operatorType": "Filter@neo4j",
+                      "args": {
+                       "Details": "c2:Class",
+                       "EstimatedRows": 439476.0
+                      },
+                      "children": [
+                       {
+                        "operatorType": "AllNodesScan@neo4j",
+                        "args": {
+                         "Details": "c2",
+                         "EstimatedRows": 2029279.0
+                        },
+                        "children": []
+                       }
+                      ]
+                     }
+                    ]
+                   }
+                  ]
+                 }
+                ]
+               }
+              ]
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "operatorType": "LockingMerge@neo4j",
+        "args": {
+         "Details": "CREATE (c1)-[rel2:DF_C {Type: EType}]->(c2), ON CREATE SET rel2.count = df_freq, LOCK(c1, c2)",
+         "EstimatedRows": 1020.5544169284899
+        },
+        "children": [
+         {
+          "operatorType": "Filter@neo4j",
+          "args": {
+           "Details": "rel2.Type = EType",
+           "EstimatedRows": 7.926055329140185e-10
+          },
+          "children": [
+           {
+            "operatorType": "Expand(Into)@neo4j",
+            "args": {
+             "Details": "(c1)-[rel2:DF_C]->(c2)",
+             "EstimatedRows": 1.585211065828037e-08
+            },
+            "children": [
+             {
+              "operatorType": "Argument@neo4j",
+              "args": {
+               "Details": "c1, c2, EType, df_freq",
+               "EstimatedRows": 1020.5544169284899
+              },
+              "children": []
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "corr_c_query": "\n        MATCH ( ce : Class ) <-[:OBS]- ( e : Event ) -[corr:CORR]-> ( t : Entity ) -[:OBS]-> ( ct : Class )\n        MERGE ( ce ) -[rel2:CORR_C]-> ( ct ) \n        ",
+ "corr_c_piano": {
+  "operatorType": "ProduceResults@neo4j",
+  "args": {
+   "Details": "",
+   "EstimatedRows": 4279275.0
+  },
+  "children": [
+   {
+    "operatorType": "EmptyResult@neo4j",
+    "args": {
+     "EstimatedRows": 4279275.0
+    },
+    "children": [
+     {
+      "operatorType": "Apply@neo4j",
+      "args": {
+       "EstimatedRows": 4279275.0
+      },
+      "children": [
+       {
+        "operatorType": "Filter@neo4j",
+        "args": {
+         "Details": "NOT anon_1 = anon_0 AND ce:Class",
+         "EstimatedRows": 4279275.0
+        },
+        "children": [
+         {
+          "operatorType": "Expand(All)@neo4j",
+          "args": {
+           "Details": "(e)-[anon_0:OBS]->(ce)",
+           "EstimatedRows": 4322500.0
+          },
+          "children": [
+           {
+            "operatorType": "Filter@neo4j",
+            "args": {
+             "Details": "e:Event",
+             "EstimatedRows": 4322500.0
+            },
+            "children": [
+             {
+              "operatorType": "Expand(All)@neo4j",
+              "args": {
+               "Details": "(t)<-[corr:CORR]-(e)",
+               "EstimatedRows": 4322500.0
+              },
+              "children": [
+               {
+                "operatorType": "Filter@neo4j",
+                "args": {
+                 "Details": "ct:Class",
+                 "EstimatedRows": 539403.0
+                },
+                "children": [
+                 {
+                  "operatorType": "Expand(All)@neo4j",
+                  "args": {
+                   "Details": "(t)-[anon_1:OBS]->(ct)",
+                   "EstimatedRows": 539403.0
+                  },
+                  "children": [
+                   {
+                    "operatorType": "Filter@neo4j",
+                    "args": {
+                     "Details": "t:Entity",
+                     "EstimatedRows": 539403.0
+                    },
+                    "children": [
+                     {
+                      "operatorType": "AllNodesScan@neo4j",
+                      "args": {
+                       "Details": "t",
+                       "EstimatedRows": 2029279.0
+                      },
+                      "children": []
+                     }
+                    ]
+                   }
+                  ]
+                 }
+                ]
+               }
+              ]
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "operatorType": "LockingMerge@neo4j",
+        "args": {
+         "Details": "CREATE (ce)-[rel2:CORR_C]->(ct), LOCK(ce, ct)",
+         "EstimatedRows": 4279275.0
+        },
+        "children": [
+         {
+          "operatorType": "Expand(Into)@neo4j",
+          "args": {
+           "Details": "(ce)-[rel2:CORR_C]->(ct)",
+           "EstimatedRows": 6.646930306898663e-05
+          },
+          "children": [
+           {
+            "operatorType": "Argument@neo4j",
+            "args": {
+             "Details": "ce, ct",
+             "EstimatedRows": 4279275.0
+            },
+            "children": []
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

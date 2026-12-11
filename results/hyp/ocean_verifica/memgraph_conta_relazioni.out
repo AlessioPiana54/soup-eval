@@ -1,0 +1,9 @@
+om_x1 import HTTP 201 2 s file MB 11
+relazioni: "t","n" | """DF""","136545" | """CORR""","147385" | 
+nodi: "l","n" | "[""Entity""]","10840" | "[""Event""]","21008" | 
+om_x25 import HTTP 201 62 s file MB 289
+relazioni: "t","n" | """DF""","3414897" | """CORR""","3684625" | 
+nodi: "l","n" | "[""Entity""]","269728" | "[""Event""]","525200" | 
+om_x50 import HTTP 201 130 s file MB 580
+relazioni: "t","n" | """DF""","6829847" | """CORR""","7369250" | 
+nodi: "l","n" | "[""Entity""]","539403" | "[""Event""]","1050400" | 

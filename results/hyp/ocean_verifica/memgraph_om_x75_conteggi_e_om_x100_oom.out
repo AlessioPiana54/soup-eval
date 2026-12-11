@@ -1,0 +1,7 @@
+om_x75 import HTTP 201 293 s file MB 871
+relazioni: "t","n" | """DF""","10244797" | """CORR""","11053875" | 
+nodi: "l","n" | "[""Entity""]","809078" | "[""Event""]","1575600" | 
+=== BENCH x100
+[bench] 20261211-151825-v2-om_x100 dry_run=False runs=1 mode=cold
+[bench] {"type": "run", "run_id": "20261211-151825-v2-om_x100", "run": 1, "warmup": false, "ts": "2026-12-11T15:18:38", "ok": false, "error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))", "ac_power_fine": true, "peak_mem_mib": {"eval-v2-engine": 11806.7, "eval-v2-database": 8197.1, "_totale_simultaneo": 14901.3}, "engine_mem_limit_mib": nu
+[bench] scritto C:\Users\aless\Desktop\soup-plugin-based\soup-eval\results\raw\bench_20261211-151825-v2-om_x100.jsonl
