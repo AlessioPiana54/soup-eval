@@ -1,0 +1,14 @@
+\scriptsize
+\renewcommand{\arraystretch}{1.2}
+\setlength{\tabcolsep}{2.5pt}
+\begin{tabular}{lr|rrr|rrr|rrr}
+\hline
+& & \multicolumn{3}{c|}{ocean-lib (Neo4j)} & \multicolumn{3}{c|}{SOUP Studio (Memgraph)} & \multicolumn{3}{c}{SOUP Studio (Neo4j)} \\
+Dataset & Ordini & esito & tempo & RAM & esito & tempo & RAM & esito & tempo & RAM \\
+\hline
+\texttt{om\_x25} & 50.000 & ok & 44,4 & 11493 & ok & 93,1 & 3024 / 3430 & ok & 141,4 & 2748 / 10697 \\
+\texttt{om\_x50} & 100.000 & ok & 43,6 & 12347 & ok & 204,2 & 5976 / 7139 & fallita & -- & -- \\
+\texttt{om\_x75} & 150.000 & fallita & -- & -- & ok & 345,1 & 8876 / 11131 & -- & -- & -- \\
+\texttt{om\_x100} & 200.000 & -- & -- & -- & fallita & -- & -- & -- & -- & -- \\
+\hline
+\end{tabular}

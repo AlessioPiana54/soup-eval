@@ -1,0 +1,17 @@
+{
+ "ocean": {
+  "ultimo_ok_ordini": 100000,
+  "primo_fallito_ordini": 150000,
+  "gap_ordini": 50000
+ },
+ "memgraph": {
+  "ultimo_ok_ordini": 150000,
+  "primo_fallito_ordini": 200000,
+  "gap_ordini": 50000
+ },
+ "neo4j": {
+  "ultimo_ok_ordini": 50000,
+  "primo_fallito_ordini": 100000,
+  "gap_ordini": 50000
+ }
+}
